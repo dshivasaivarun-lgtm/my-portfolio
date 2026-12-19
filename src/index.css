@@ -1,0 +1,13 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:#0d0e0c;color:#e7e9f5;font-family:'Roboto',system-ui,sans-serif;overflow-x:hidden;
+ background-image:radial-gradient(900px 500px at 85% -10%,rgba(143,195,31,.14),transparent),radial-gradient(700px 500px at -10% 40%,rgba(182,240,42,.07),transparent)}
+h1,h2,h3{font-family:'Roboto',system-ui,sans-serif;letter-spacing:-.02em}
+:focus-visible{outline:2px solid #b6f02a;outline-offset:3px;border-radius:6px}
+.glass{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);backdrop-filter:blur(14px)}
+.gborder{position:relative}
+.gborder::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(135deg,#8fc31f,transparent 40%,#b6f02a);
+ -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.55;transition:opacity .3s;pointer-events:none}
+.gborder:hover::before{opacity:1}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+@media (hover:hover) and (pointer:fine){.cursor-on,.cursor-on *{cursor:none}}
